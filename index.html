@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad CRUD - 5IM8</title>
+
+    <!-- Asegúrate de que style.css esté en la MISMA carpeta que index.html -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- JS de animaciones (ui.js debe estar también en la misma carpeta) -->
+    <script src="ui.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+    <!-- HEADER -->
+    <header class="app-header fade-in-up">
+        <div class="logo-badge">CRUD</div>
+
+        <!-- MENÚ: cambia los href solo si tus archivos tienen otro nombre -->
+        <nav class="top-nav">
+            <a href="index.html" class="active">Inicio</a>
+            <a href="registroProducto.html">Registro de producto</a>
+            <a href="listaProducto.jsp">Lista de productos</a>
+            <a href="eliminarProducto.jsp">Eliminar productos</a>
+            <a href="modificarProducto.html">Modificar productos</a>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL CENTRADO -->
+    <main class="hero fade-in-up">
+        <!-- CARD PRINCIPAL -->
+        <section class="hero-main card">
+            <div class="card-header">
+                <h1 class="app-title">Actividad CRUD<br>5IM8</h1>
+                <span class="card-badge">Proyecto escolar</span>
+            </div>
+
+            <p class="hero-text">
+                Bienvenido al sistema CRUD de productos.  
+                Desde aquí puedes registrar, consultar, actualizar y eliminar productos
+                de manera sencilla.
+            </p>
+
+            <div class="hero-actions">
+                <a href="registroProducto.html" class="btn">Registrar producto</a>
+                <a href="listaProducto.jsp" class="btn btn-ghost">Ver lista de productos</a>
+            </div>
+        </section>
+
+        <!-- CARD "SOBRE LA EMPRESA" -->
+        <section class="card hero-secondary">
+            <h2 class="card-title">Sobre la empresa</h2>
+            <p class="hero-secondary-text">
+                Aquí puedes poner una pequeña descripción de la empresa,
+                su giro, misión o cualquier texto que el profe quiera ver.
+            </p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer fade-in-up">
+        <p>
+            © Desarrollado por
+            <span class="highlight">DELGADO CERROS RODRIGO DANIEL</span>.
+        </p>
+    </footer>
+</div>
+</body>
+</html>
